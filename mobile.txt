@@ -1,0 +1,4 @@
+Mobile Name, Model Number, Brand, Price
+Galaxy S23, SM-S911B, Samsung, 70000
+iPhone 14, A2882, Apple, 80000
+Pixel 7, GVU6C, Google, 60000
